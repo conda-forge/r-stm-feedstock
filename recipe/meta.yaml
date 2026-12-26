@@ -3,7 +3,7 @@
 
 package:
   name: r-stm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e82441acadd00d2e2229628ee00fb88010b1c3d71544761fb15482bf7e0cdbdf
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
